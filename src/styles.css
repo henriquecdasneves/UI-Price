@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -41,6 +43,9 @@ body {
 
 .price-list {
   margin-top: 4rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
 }
 
 .price-card {
@@ -73,4 +78,29 @@ body {
 
 .price-card li ion-icon {
   font-size: 20px;
+  margin-right: 5px;
+  color: var(--accent);
+  vertical-align: middle;
+}
+
+.price span {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.price-card button {
+  margin-top: auto;
+  padding: 15px;
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.price-card button:hover {
+  scale: 1.02;
 }
